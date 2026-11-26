@@ -1,0 +1,150 @@
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#titlepage {
+  margin-right: auto;
+}
+
+.nav-link {
+  margin-left: 20px;
+  text-decoration: none;
+  color:black;
+}
+
+
+#nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  align-items: center; 
+  gap: 15px;
+  background-color:rgb(243, 243, 237); 
+}
+
+body{
+  background-color:rgb(243, 243, 225);
+  font-family: Arial, sans-serif;
+  width: 100%;
+  padding:6rem 1rem;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+
+
+.box
+  
+ {width: 10vw;
+  height:10vh;
+  border: 2px solid #3498db;}
+
+  .content{
+    display:flex;
+justify-content:center;
+flex-wrap: wrap;
+gap: 20px;
+
+}
+
+#header-img{
+  width:70px;
+  height:70px;
+  display: block;
+   border-radius: 50%;
+
+}
+
+#titlepage{
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+#introduction{
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+.box {
+  
+  height:100%;
+  border: 1px solid #000;
+  display: flex;
+  flex: 0 0 150px;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+  .content{
+    display:flex;
+justify-content:center;
+flex-wrap: wrap;
+gap: 20px;
+
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#submit {
+  display: block;
+  padding: 0.2rem 1.5rem;
+  background-color:rgb(167, 167, 231);
+  font-size: 1rem;
+  font-weight: 700;
+  margin:0.7rem;
+}
+
+.nameplan{
+  background-color:rgb(203, 203, 206);
+  width:100%;
+}
+
+.price{
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.box p {
+  margin:0.7rem;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin:10px;
+}
+
+button:hover {
+  background-color: #39843d;
+}
+  
